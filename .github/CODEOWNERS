@@ -1,0 +1,8 @@
+# All workflow files require approval from DevOps-Deepankar
+.github/workflows/*  @DevOps-Deepankar
+
+# Protect deployment scripts
+scripts/deploy.sh    @DevOps-Deepankar
+
+# Entire repo owned by DevOps-Deepankar
+*                    @DevOps-Deepankar
